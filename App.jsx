@@ -73,11 +73,11 @@ export default function App() {
           >
             <h1 className="text-5xl font-black text-pink-600 mb-4">I Knew It! 🎉</h1>
             <p className="text-xl text-gray-600 mb-6">Best decision ever! ❤️</p>
-            <img
-              src="/public/valentine.gif.png"
-              alt="Cute Valentine Bear"
-              className="mx-auto rounded-2xl w-64 shadow-lg border-4 border-pink-100"
-            />
+           <img
+  src="/valentine.gif.png"
+  alt="Cute Valentine Bear"
+  className="mx-auto rounded-2xl w-64 shadow-lg border-4 border-pink-100"
+/>
           </motion.div>
         )}
       </AnimatePresence>
